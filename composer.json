@@ -1,0 +1,25 @@
+{
+  "name": "owlympus/gpay-token-decrypt",
+  "description": "Decrypt Google Pay tokens",
+  "type": "library",
+  "license": "MIT",
+  "autoload": {
+    "psr-4": {
+      "Owlympus\\GpayTokenDecrypt\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Yannick",
+      "email": "yannick.dudziak@gmail.com"
+    }
+  ],
+  "require": {
+    "ext-openssl": "*",
+    "php": ">=8.4",
+    "psr/simple-cache": "^3.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^12.5"
+  }
+}
